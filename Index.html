@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshu Growth Hub</title>
+  <style>
+    body {font-family: Arial; margin:0; background:#0f172a; color:white;}
+    header {padding:20px; text-align:center; background:#1e293b;}
+    h1 {color:#38bdf8;}
+    .container {padding:20px;}
+    .card {background:#1e293b; padding:20px; margin:15px 0; border-radius:10px;}
+    button {background:#38bdf8; border:none; padding:10px 20px; color:black; border-radius:5px; cursor:pointer;}
+    footer {text-align:center; padding:15px; background:#1e293b;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Harshu Growth Hub</h1>
+  <p>AI Powered Digital Marketing System</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🚀 Services</h2>
+    <ul>
+      <li>SEO Optimization</li>
+      <li>Social Media Marketing</li>
+      <li>AI Content Generation</li>
+      <li>Email Marketing</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🔥 Auto Content Generator</h2>
+    <button onclick="generateContent()">Generate Post</button>
+    <p id="content"></p>
+  </div>
+
+  <div class="card">
+    <h2>📩 Contact / Lead Form</h2>
+    <input type="text" placeholder="Your Name" id="name"><br><br>
+    <input type="email" placeholder="Your Email" id="email"><br><br>
+    <button onclick="submitForm()">Submit</button>
+    <p id="msg"></p>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Harshu Growth Hub | Owner: Harshad Parmar</p>
+</footer>
+
+<script>
+function generateContent(){
+  const posts = [
+    "🔥 Grow your business with AI marketing!",
+    "🚀 Get more followers and sales today!",
+    "💡 Smart digital marketing for fast growth!"
+  ];
+  document.getElementById('content').innerText = posts[Math.floor(Math.random()*posts.length)];
+}
+
+function submitForm(){
+  let name = document.getElementById('name').value;
+  let email = document.getElementById('email').value;
+
+  if(name && email){
+    document.getElementById('msg').innerText = "✅ Lead Saved Successfully!";
+  } else {
+    document.getElementById('msg').innerText = "❌ Please fill all fields";
+  }
+}
+</script>
+
+</body>
+</html>
